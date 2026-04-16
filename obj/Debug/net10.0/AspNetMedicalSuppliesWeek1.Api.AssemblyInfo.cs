@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AspNetMedicalSuppliesWeek1.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+49b14960923bd14a435a7a8dcf18052d92399cd0")]
 [assembly: System.Reflection.AssemblyProductAttribute("AspNetMedicalSuppliesWeek1.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AspNetMedicalSuppliesWeek1.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
